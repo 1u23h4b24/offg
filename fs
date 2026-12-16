@@ -5,7 +5,7 @@ namespace AotForms
     internal static class Offsets
     {
         internal static uint Il2Cpp = 0x0;
-        internal static uint InitBase = 0xA150120;
+        internal static uint InitBase = 0x0A3E6EF4;
         internal static uint StaticClass = 0x5C;
 
         internal static uint CurrentMatch = 0x50;

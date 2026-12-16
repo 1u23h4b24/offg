@@ -5,7 +5,7 @@ namespace AotForms
     internal static class Offsets
     {
         internal static uint Il2Cpp = 0x0;
-        internal static uint InitBase = 0x0A3E6EF4;
+        internal static uint InitBase = 0xA150120;
         internal static uint StaticClass = 0x5C;
 
         internal static uint CurrentMatch = 0x50;
@@ -24,7 +24,7 @@ namespace AotForms
         internal static uint Avatar_IsVisible = 0x99;
         internal static uint Avatar_Data = 0x14;
         internal static uint Avatar_Data_IsTeam = 0x59;
-        internal static uint PlayerID = 0x268;
+        internal static uint PlayerID = 0x2A8;
 
         internal static uint BaseProfileInfo = 0x1DCC;
         internal static uint IsClientBot = 0x364;
@@ -32,12 +32,12 @@ namespace AotForms
         internal static uint Camera = 0x18;
         internal static uint MainCameraTransform = 0x2C8;
 
-        internal static uint AimRotation = 0x408;
+        internal static uint AimRotation = 0x480;
         internal static uint CurrentObserver = 0xB4;
         internal static uint ObserverPlayer = 0x28;
         internal static uint Weapon = 0x474;
         internal static uint WeaponData = 0x58;
-        internal static uint WeaponRecoil = 0xC;
+        internal static uint WeaponRecoil = 0x0C;
         internal static uint UnkPlayerWeaponInfoClass = 0x4a8;
         internal static uint IsCombineWeapon = 0xd8;
         internal static uint WeaponOnHand = 0x54;
@@ -50,7 +50,7 @@ namespace AotForms
         internal static uint RayDir = 0x2C;
         internal static uint LockedAimingCollider = 0x54;
         internal static uint Collider = 0x528;
-        internal static uint LocalPlayerAttributes = 0x540;
+        internal static uint LocalPlayerAttributes = 0x53C;
         internal static uint NoReload = 0xC1;
         internal static uint RunSpeedUpScale = 0x1d8;
         internal static uint GameTimer = 0x10;
@@ -58,8 +58,8 @@ namespace AotForms
         internal static uint pomba;
         internal static uint ViewMatrix = 0xE0;
 
-        internal static uint sAim1 = 0xA50;
-        internal static uint sAim2 = 0x5CC;
+        internal static uint sAim1 = 0x5CC;
+        internal static uint sAim2 = 0xA50;
         internal static uint sAim3 = 0x38; // Thường là StartPosition
         internal static uint sAim4 = 0x2C; // Thường là RayDir
 

@@ -2,32 +2,32 @@ Namespace AotForms
 {
     internal enum Bones : uint
     {
-        Head = 0x49c,
+        Head = 0x4dc,
 
-        Spine = 0x4a4,
+        Spine = 0x4e4,
 
-        Hip = 0x4a0,
+        Hip = 0x4e0,
 
-        Root = 0x4b0,
+        Root = 0x4f0,
 
-        LeftAnkle = 0x4b8,
+        LeftAnkle = 0x4f8,
 
-        RightAnkle = 0x4bc,
+        RightAnkle = 0x4fc,
 
-        LeftFoot = 0x4c0,
+        LeftFoot = 0x500,
 
-        RightFoot = 0x4c4,
+        RightFoot = 0x504,
 
-        LeftShoulder = 0x4d0,
+        LeftShoulder = 0x510,
 
-        RightShoulder = 0x4d4,
+        RightShoulder = 0x514,
 
-        RightHand = 0x498,
+        RightHand = 0x4d8,
 
-        LeftHand = 0x4c8,
+        LeftHand = 0x508,
 
-        RightElbow = 0x4e0,
+        RightElbow = 0x520,
 
-        LeftElbow = 0x4e4,     // LeftElbow
+        LeftElbow = 0x524,     // LeftElbow
     }
 }
